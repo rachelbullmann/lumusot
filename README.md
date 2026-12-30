@@ -2,6 +2,9 @@
 
 MMORPG 2D baseado na engine OpenTibia (Canary/TFS + OTClient), ambientado em uma academia de magia com IP original (**Spec 009**).
 
+- **Nunca jogou antes?** Leia o guia simples para iniciantes sem termos técnicos em [COMO_JOGAR.md](COMO_JOGAR.md).
+- **Quer subir rápido no Windows?** Dê duplo clique em `start-lumusot.bat` (com o Docker Desktop aberto) e acesse `http://localhost:8080`.
+
 ## 1. Estratégia do MVP (Base Tradicional Primeiro)
 - O servidor sobe **imediatamente sobre uma base estável de Canary + MariaDB + OTClient padrão** usando o mapa e os sprites nativos (`LUMUSOT.USE_CUSTOM_ITEMS = false` em `lumusot_constants.lua`), sem exigir `.spr`/`.dat` ou mapa customizado no primeiro dia.
 - Todos os sistemas do **LumusOT** (Ordens `60001`, Vocações desacopladas `60004`, 8 feitiços em Latim `60020–60027`, Grimórios, 7 NPCs, 8 criaturas, Promotions `60005` e Painel Arcano `Ctrl+L` no OTClient) já rodam sobre essa base.

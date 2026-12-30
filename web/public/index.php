@@ -278,6 +278,26 @@ try {
       <div class="order aether"><h3>Ordem de Aether</h3><p>Sabedoria arcana — +5% de regeneração e economia de mana.</p></div>
       <div class="order terra"><h3>Ordem de Terra</h3><p>Lealdade e preservação — +5% de eficiência em curas e poções.</p></div>
     </section>
+
+    <section class="card">
+      <h2>Nunca jogou antes? Como jogar LumusOT em 4 passos simples</h2>
+      <ul class="list" style="margin-bottom: 18px;">
+        <li><span><strong>1. Crie sua conta grátis:</strong> preencha o formulário lá em cima com seu e-mail, uma senha e o nome do seu personagem.</span><span>1 min</span></li>
+        <li><span><strong>2. Baixe o aplicativo do jogo (Windows):</strong> clique no botão abaixo, descompacte o arquivo <code>.zip</code> e abra o <code>otclient.exe</code>.</span><span><a href="https://github.com/opentibiabr/otclient/releases/download/4.2/otclient-windows-solution-directx.zip" target="_blank" rel="noopener" style="color:#f2c94c;font-weight:700;text-decoration:none;">Baixar Jogo (Windows) →</a></span></li>
+        <li><span><strong>3. Faça login no jogo:</strong> na tela inicial do aplicativo, coloque seu e-mail, sua senha e o endereço <code>http://<?= htmlspecialchars($serverIp) ?>:8080/login.php</code>.</span><span>Entrar</span></li>
+        <li><span><strong>4. Comece sua jornada mágica:</strong> fale com o <strong>Oráculo de Seleção</strong> (escolha sua Ordem), depois pegue sua varinha com o <strong>Mestre Vaelen</strong> e seu bilhete com o <strong>Guarda-Portões Bram</strong>.</span><span>Jogar!</span></li>
+      </ul>
+
+      <h2>Controles Básicos (Para Quem Nunca Jogou)</h2>
+      <ul class="list">
+        <li><span><strong>Andar pelo mapa:</strong> use as setinhas do teclado (↑ ↓ ← →) ou clique com o mouse onde quer ir.</span><span>Movimento</span></li>
+        <li><span><strong>Conversar com personagens (NPCs):</strong> chegue perto e digite <code>hi</code> no chat; depois responda com as palavras destacadas (ex.: <code>solis</code>, <code>varinha</code>, <code>bilhete</code>, <code>curar</code>).</span><span>Diálogo</span></li>
+        <li><span><strong>Usar feitiços e ver sua Ordem:</strong> aperte <code>Ctrl + L</code> para abrir o Painel Arcano ou digite o nome do feitiço no chat (ex.: <code>sanare</code> para se curar).</span><span>Magia</span></li>
+        <li><span><strong>Lutar contra criaturas e pegar tesouros:</strong> clique no nome da criatura na lista <em>Battle</em> para atacar; quando vencer, clique com o botão direito nela para pegar moedas e Grimórios.</span><span>Combate</span></li>
+        <li><span><strong>Aprender novos feitiços:</strong> clique com o botão direito em um <strong>Grimório</strong> na sua bolsa ou faça aulas com os professores da Academia.</span><span>Evolução</span></li>
+        <li><span><strong>Ver suas missões de caça:</strong> digite <code>!tasks</code> no chat para ver qual criatura caçar e ganhar XP e moedas extras.</span><span>Missões</span></li>
+      </ul>
+    </section>
   </div>
 </body>
 </html>
