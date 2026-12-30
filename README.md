@@ -2,15 +2,16 @@
 
 MMORPG 2D baseado na engine OpenTibia (Canary/TFS + OTClient), ambientado em uma academia de magia com IP original (**Spec 009**).
 
-## 1. Pré-requisitos
+## 1. Estratégia do MVP (Base Tradicional Primeiro)
+- O servidor sobe **imediatamente sobre uma base estável de Canary + MariaDB + OTClient padrão** usando o mapa e os sprites nativos (`LUMUSOT.USE_CUSTOM_ITEMS = false` em `lumusot_constants.lua`), sem exigir `.spr`/`.dat` ou mapa customizado no primeiro dia.
+- Todos os sistemas do **LumusOT** (Ordens `60001`, Vocações desacopladas `60004`, 8 feitiços em Latim `60020–60027`, Grimórios, 7 NPCs, 8 criaturas, Promotions `60005` e Painel Arcano `Ctrl+L` no OTClient) já rodam sobre essa base.
+- A ala customizada da **Academia de Aethelgard** (RME) e sprites 45° próprios entram de forma incremental depois que o servidor estiver testado no ar.
+
+## 2. Pré-requisitos
 - **Git** instalado na máquina.
 - **Docker Desktop** (com suporte a `docker compose`) para subir o banco MariaDB e o servidor Canary/TFS.
 - **Python 3** para rodar o validador automático AI-DLC (`scripts/validate_lumusot.py`).
-- **OTClient (Mehah ou v8)** para conectar no servidor local e testar in-game.
-- **Opcional (Arte e Mapa — Dev B):**
-  - **Aseprite** ou **LibreSprite** (gratuito) para edição de pixel art 32×32 / 64×64.
-  - **Object Builder** para empacotar sprites em `.spr` e `.dat`.
-  - **Remere's Map Editor (RME)** para editar o mapa `.otbm`.
+- **OTClient (Mehah ou v8)** com os arquivos padrão compatíveis com a versão do Canary (copie a pasta `client/mods/lumusot/` para `mods/` do seu OTClient para ativar o Painel Arcano com `Ctrl+L`).
 
 ## 2. Instalação Rápida (Ambiente Local de Testes)
 

@@ -194,15 +194,16 @@ def check_duplicates_in_constants() -> list[str]:
             errors.append(f"Storage duplicado {val}: {seen_storages[val]} e {name}")
         seen_storages[val] = name
 
-    # Item IDs customizados (bloco LUMUSOT.ITEMS)
-    items_block = re.search(r"LUMUSOT\.ITEMS\s*=\s*\{(.*?)\n\}", text, re.S)
-    if items_block:
-        item_matches = re.findall(r"([A-Z0-9_]+)\s*=\s*(\d+)\b", items_block.group(1))
-        seen_items: dict[str, str] = {}
-        for name, val in item_matches:
-            if val in seen_items:
-                errors.append(f"Item ID duplicado {val}: {seen_items[val]} e {name}")
-            seen_items[val] = name
+    # Item IDs (verifica duplicidade separadamente em NATIVE_ITEMS e CUSTOM_ITEMS)
+    for table_name in ("NATIVE_ITEMS", "CUSTOM_ITEMS"):
+        block = re.search(rf"local\s+{table_name}\s*=\s*\{{(.*?)\n\}}", text, re.S)
+        if block:
+            item_matches = re.findall(r"([A-Z0-9_]+)\s*=\s*(\d+)\b", block.group(1))
+            seen_items: dict[str, str] = {}
+            for name, val in item_matches:
+                if val in seen_items:
+                    errors.append(f"Item ID duplicado em {table_name} ({val}): {seen_items[val]} e {name}")
+                seen_items[val] = name
 
     return errors
 
@@ -260,13 +261,13 @@ def check_xml_files() -> list[str]:
         except ET.ParseError as exc:
             errors.append(f"{xml_file.relative_to(ROOT)}: XML inválido ({exc})")
 
-    # Cross-check: todo item 500xx em lumusot_constants.lua precisa existir em items_lumusot.xml
+    # Cross-check: todo item 500xx em CUSTOM_ITEMS precisa existir em items_lumusot.xml
     constants_text = (LUA_DIR / "lib" / "lumusot_constants.lua").read_text(encoding="utf-8")
-    items_block = re.search(r"LUMUSOT\.ITEMS\s*=\s*\{(.*?)\n\}", constants_text, re.S)
+    items_block = re.search(r"local\s+CUSTOM_ITEMS\s*=\s*\{(.*?)\n\}", constants_text, re.S)
     if items_block and defined_custom_items:
         for name, val in re.findall(r"([A-Z0-9_]+)\s*=\s*(50\d{3})\b", items_block.group(1)):
             if val not in defined_custom_items:
-                errors.append(f"Item {name} ({val}) em lumusot_constants.lua não encontrado em items_lumusot.xml")
+                errors.append(f"Item {name} ({val}) em CUSTOM_ITEMS não encontrado em items_lumusot.xml")
 
     return errors
 

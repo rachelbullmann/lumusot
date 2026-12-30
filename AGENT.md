@@ -8,6 +8,10 @@
   - Todo conteúdo deve seguir integralmente o rebranding original definido na **Spec 009**.
 - **Referência de Mercado e Produto:**
   - Benchmark de operação, cliente próprio, qualidade de vida (QoL), Linked Tasks, monetização sustentável (VIP/cosméticos, sem pay-to-win tóxico) e engajamento com streamers: **RubinOT**.
+- **Estratégia de Entrega do MVP (Base Tradicional Primeiro → Customização Incremental):**
+  - Subir primeiro uma base estável padrão de **Canary/TFS + MariaDB (Docker) + OTClient** usando o mapa e os sprites padrão já funcionais (`LUMUSOT.USE_CUSTOM_ITEMS = false`).
+  - Manter integralmente a arquitetura do LumusOT (Spec 009, Ordens `60001`, Vocações desacopladas `60004`, feitiços em Latim `60020–60039`, NPCs e Promotions `60005`) rodando sobre essa base.
+  - Personalizar gradualmente a ala customizada da **Academia de Aethelgard**, novos sprites 45° e sistemas avançados sem travar o servidor no ar.
 
 ## 2. Arquitetura de Storages Oficiais
 - **Casa / Ordem (`storage 60001`)** — Identidade, RP, Sala Comunal e Passiva Leve (~5%):

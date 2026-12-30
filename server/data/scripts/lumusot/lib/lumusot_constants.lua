@@ -128,35 +128,84 @@ LUMUSOT.PROMOTIONS = {
 	},
 }
 
--- Faixa reservada de IDs customizados LumusOT (50001–50099)
--- Atualizar conforme items.xml / Object Builder final.
-LUMUSOT.ITEMS = {
-	-- Moedas (mapeadas para Cobre, Prata e Ouro)
+-- Modo de compatibilidade MVP:
+-- false = usa IDs nativos estáveis do Canary/OpenTibia (boot imediato sem .spr/.dat customizado)
+-- true  = usa faixa customizada 50001–50099 (items_lumusot.xml + Object Builder)
+LUMUSOT.USE_CUSTOM_ITEMS = false
+
+local NATIVE_ITEMS = {
+	-- Moedas (mapeadas visualmente para Cobre, Prata e Ouro)
+	COIN_COBRE = 3031,       -- gold coin
+	COIN_PRATA = 3035,       -- platinum coin
+	COIN_OURO = 3043,        -- crystal coin
+
+	-- Varinhas (IDs nativos Canary/OpenTibia)
+	WAND_BASICA = 3074,      -- wand of vortex
+	WAND_AZEVINHO = 3075,    -- wand of dragonbreath
+	WAND_TEIXO = 3072,       -- wand of decay
+	WAND_SALGUEIRO = 3071,   -- wand of inferno
+
+	-- Capas e equipamentos iniciais
+	CAPA_APRENDIZ = 3561,    -- jacket / tunic
+	CAPA_SOLIS = 3566,       -- red robe
+	CAPA_UMBRA = 3565,       -- cape
+	CAPA_AETHER = 3567,      -- blue robe
+	CAPA_TERRA = 3563,       -- green tunic
+	BOLSA_ARCANA = 2854,     -- backpack
+
+	-- Poções e consumíveis
+	POCAO_VIDA_MENOR = 266,  -- health potion
+	POCAO_MANA_MENOR = 268,  -- mana potion
+	ANTIDOTO_HERBAL = 7644,  -- antidote potion
+	POCAO_VIDA_MEDIA = 236,  -- strong health potion
+
+	-- Grimórios (8 livros/spellbooks nativos distintos para Action onUse sem conflito)
+	GRIMOIRE_EXARMARE = 2815,
+	GRIMOIRE_IGNIS = 2816,
+	GRIMOIRE_TORPOR = 2817,
+	GRIMOIRE_SCUTUM = 2818,
+	GRIMOIRE_SANARE = 2819,
+	GRIMOIRE_SCINDERE = 2820,
+	GRIMOIRE_GLACIES = 2821,
+	GRIMOIRE_SALUS = 2822,
+
+	-- Drops temáticos de criaturas (mapeados para itens nativos seguros no MVP)
+	QUEIJO_MAGICO = 3607,    -- cheese
+	PO_DE_RATO = 3119,       -- mouldy cheese / quest drop
+	RAIZ_MANDRAGORA = 3732,  -- green mushroom / herb
+	BOLSA_ERVAS = 2853,      -- bag
+	ASA_DIABRETE = 5894,     -- bat wing
+	FRAGMENTO_SOMBRA = 5909, -- white/dark piece of cloth
+	ANEL_DE_FOCO = 3051,     -- energy ring
+	TEIA_RESISTENTE = 5879,  -- spider silk
+	FRASCO_VENENO = 2874,    -- vial
+	CLAVA_MADEIRA = 3270,    -- club
+	PELE_GROSSA = 5878,      -- minotaur leather
+	ESCAMA_MAGICA = 5920,    -- green dragon scale
+	PRESA_VENENOSA = 5883,   -- ape fur / fang placeholder
+	MANTO_RASGADO = 5911,    -- cloth
+	ESSENCIA_FRIO = 5902,    -- honeycomb / essence placeholder
+	GEMA_DA_ALMA = 3028,     -- small diamond
+}
+
+local CUSTOM_ITEMS = {
 	COIN_COBRE = 3031,
 	COIN_PRATA = 3035,
 	COIN_OURO = 3043,
-
-	-- Varinhas
 	WAND_BASICA = 50001,
 	WAND_AZEVINHO = 50002,
 	WAND_TEIXO = 50003,
 	WAND_SALGUEIRO = 50004,
-
-	-- Capas e equipamentos iniciais
 	CAPA_APRENDIZ = 50010,
 	CAPA_SOLIS = 50011,
 	CAPA_UMBRA = 50012,
 	CAPA_AETHER = 50013,
 	CAPA_TERRA = 50014,
 	BOLSA_ARCANA = 50015,
-
-	-- Poções e consumíveis
 	POCAO_VIDA_MENOR = 50016,
 	POCAO_MANA_MENOR = 50017,
 	ANTIDOTO_HERBAL = 50018,
 	POCAO_VIDA_MEDIA = 50019,
-
-	-- Grimórios (Spec 002 / 005 / 006)
 	GRIMOIRE_EXARMARE = 50020,
 	GRIMOIRE_IGNIS = 50021,
 	GRIMOIRE_TORPOR = 50022,
@@ -165,8 +214,6 @@ LUMUSOT.ITEMS = {
 	GRIMOIRE_SCINDERE = 50025,
 	GRIMOIRE_GLACIES = 50026,
 	GRIMOIRE_SALUS = 50027,
-
-	-- Drops temáticos de criaturas (Spec 006)
 	QUEIJO_MAGICO = 50030,
 	PO_DE_RATO = 50031,
 	RAIZ_MANDRAGORA = 50032,
@@ -185,15 +232,18 @@ LUMUSOT.ITEMS = {
 	GEMA_DA_ALMA = 50045,
 }
 
--- Coordenadas placeholder para o MVP (atualizar com as coordenadas reais do RME)
+LUMUSOT.ITEMS = LUMUSOT.USE_CUSTOM_ITEMS and CUSTOM_ITEMS or NATIVE_ITEMS
+
+-- Coordenadas iniciais no mapa padrão do Canary (Thais/Temple fallback para boot rápido).
+-- Atualizar quando a ala customizada da Academia de Aethelgard for anexada no RME.
 LUMUSOT.POSITIONS = {
-	SALAO_SELECAO = Position(1000, 1000, 7),
-	VILA_ARCANA_ESTACAO = Position(1050, 1000, 7),
-	ACADEMIA_AETHELGARD_ESTACAO = Position(1200, 1000, 7),
-	SALA_COMUNAL_SOLIS = Position(1210, 990, 6),
-	SALA_COMUNAL_UMBRA = Position(1210, 1010, 8),
-	SALA_COMUNAL_AETHER = Position(1220, 990, 5),
-	SALA_COMUNAL_TERRA = Position(1220, 1010, 7),
+	SALAO_SELECAO = Position(32369, 32241, 7),
+	VILA_ARCANA_ESTACAO = Position(32369, 32241, 7),
+	ACADEMIA_AETHELGARD_ESTACAO = Position(32360, 32230, 7),
+	SALA_COMUNAL_SOLIS = Position(32365, 32235, 7),
+	SALA_COMUNAL_UMBRA = Position(32373, 32235, 7),
+	SALA_COMUNAL_AETHER = Position(32365, 32245, 7),
+	SALA_COMUNAL_TERRA = Position(32373, 32245, 7),
 }
 
 -- Metadados dos 8 feitiços iniciais (Latim — Spec 002 / 005 / 009)
