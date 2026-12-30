@@ -42,9 +42,35 @@ services:
       - "${LOGIN_PORT:-7171}:7171"
       - "${GAME_PORT:-7172}:7172"
       - "7173:7173"
+      - "7174:7174"
+      - "7175:7175"
     volumes:
       - ./server/data/scripts/lumusot:/canary/data-otservbr-global/scripts/lumusot
       - canary_world:/canary/data-otservbr-global/world
+
+  lumusot-web:
+    build: ./web
+    container_name: lumusot-web
+    restart: unless-stopped
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    environment:
+      MYSQL_HOST: mariadb
+      MYSQL_PORT: 3306
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-lumusot}
+      MYSQL_USER: ${MYSQL_USER:-lumusot_user}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-lumusot_pass_dev}
+      GAME_HOST: lumusot-server
+      GAME_LOGIN_PORT: 7171
+      LUMUSOT_SERVER_NAME: ${SERVER_NAME:-LumusOT}
+      SERVER_IP: ${SERVER_IP:-127.0.0.1}
+      LOGIN_PORT: ${LOGIN_PORT:-7171}
+      GAME_PORT: ${GAME_PORT:-7172}
+    ports:
+      - "8080:80"
+    volumes:
+      - ./web/public:/var/www/html
 
 volumes:
   mariadb_data:
