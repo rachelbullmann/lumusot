@@ -1,0 +1,11 @@
+Module
+  name: lumusot_hud
+  description: LumusOT — HUD de Ordem, Vocação, Promotion e Barra Rápida de Feitiços (Spec 009)
+  author: LumusOT Team
+  website: https://github.com/rachelbullmann/lumusot
+  sandboxed: true
+  autoload: true
+  autoload-priority: 1000
+  scripts: [ lumusot ]
+  @onLoad: init()
+  @onUnload: terminate()

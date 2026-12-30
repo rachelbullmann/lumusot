@@ -18,6 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SERVER_DIR = ROOT / "server"
+CLIENT_MODS_DIR = ROOT / "client" / "mods"
 LUA_DIR = SERVER_DIR / "data" / "scripts" / "lumusot"
 XML_DIR = SERVER_DIR / "data" / "XML"
 
@@ -272,18 +273,24 @@ def check_xml_files() -> list[str]:
 
 def check_dmca_terms() -> list[str]:
     errors = []
-    for path in sorted(SERVER_DIR.rglob("*")):
-        if not path.is_file():
-            continue
-        content = path.read_text(encoding="utf-8", errors="ignore").lower()
-        for term in FORBIDDEN_TERMS:
-            if term in content:
-                errors.append(f"Termo proibido (Spec 009) '{term}' encontrado em {path.relative_to(ROOT)}")
+    scan_dirs = [SERVER_DIR]
+    if CLIENT_MODS_DIR.exists():
+        scan_dirs.append(CLIENT_MODS_DIR)
+    for base in scan_dirs:
+        for path in sorted(base.rglob("*")):
+            if not path.is_file():
+                continue
+            content = path.read_text(encoding="utf-8", errors="ignore").lower()
+            for term in FORBIDDEN_TERMS:
+                if term in content:
+                    errors.append(f"Termo proibido (Spec 009) '{term}' encontrado em {path.relative_to(ROOT)}")
     return errors
 
 
 def main() -> int:
     lua_files = sorted(LUA_DIR.rglob("*.lua"))
+    if CLIENT_MODS_DIR.exists():
+        lua_files.extend(sorted(CLIENT_MODS_DIR.rglob("*.lua")))
     all_errors: list[str] = []
 
     for f in lua_files:

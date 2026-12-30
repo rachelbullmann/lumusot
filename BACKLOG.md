@@ -38,4 +38,4 @@ Planejamento ordenado por dependência técnica, já 100% rebrandado para **Lumu
 - [x] **[LumusOT] Registrar itens customizados `items_lumusot.xml` (IDs `50001`–`50045` + cross-check no validador AI-DLC)** — Servidor & Scripts — Dev A
 - [x] **[LumusOT] Implementar Spec 008: Especializações / Promotions Nível 20+ (`storage 60005` — NPC Arquimestre Doran, Auror e Mestre em Poções com `!destilar`)** — Servidor & Scripts — Dev A
 - [ ] **[LumusOT] Implementar Fase 2 da Spec 005: Aulas na Academia de Aethelgard com professores** — Servidor & Scripts — Dev A
-- [ ] **[LumusOT] Criar módulo base do OTClient (`client/mods/lumusot/`) para HUD de Ordem, Vocação e barra de feitiços** — Cliente & UI — Dev A
+- [x] **[LumusOT] Criar módulo base do OTClient (`client/mods/lumusot/`) para HUD de Ordem, Vocação, Promotion, barra de feitiços e sync via ExtendedOpcode 201** — Cliente & UI — Dev A

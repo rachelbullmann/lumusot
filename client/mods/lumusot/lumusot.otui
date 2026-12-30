@@ -1,0 +1,160 @@
+LumusSpellButton < Button
+  size: 120 26
+  font: verdana-11px-rounded
+  text-align: center
+
+MainWindow
+  id: lumusotWindow
+  !text: tr('LumusOT — Painel Arcano')
+  size: 280 390
+  @onEscape: toggle()
+
+  Label
+    id: orderLabel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    text: Ordem: Nenhuma (Oráculo de Seleção)
+    color: #f2c94c
+    font: verdana-11px-rounded
+
+  Label
+    id: vocationLabel
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 4
+    text: Arquétipo: Aprendiz (Mestre Vaelen)
+    color: #dcdcdc
+
+  Label
+    id: promotionLabel
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 4
+    text: Especialização: Nenhuma (Nível 20+)
+    color: #a8d8ff
+
+  HorizontalSeparator
+    id: sep1
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 10
+
+  Label
+    id: spellsTitle
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 8
+    text: Feitiços Rápidos (Clique para conjurar)
+    color: #ffffff
+    font: verdana-11px-rounded
+
+  Panel
+    id: spellsGrid
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 136
+    margin-top: 6
+    layout:
+      type: grid
+      cell-size: 120 28
+      cell-spacing: 6
+      num-columns: 2
+
+    LumusSpellButton
+      id: btnSanare
+      text: Sanare (25m)
+      @onClick: castSpell('sanare')
+
+    LumusSpellButton
+      id: btnExarmare
+      text: Exarmare (20m)
+      @onClick: castSpell('exarmare')
+
+    LumusSpellButton
+      id: btnIgnis
+      text: Ignis (30m)
+      @onClick: castSpell('ignis')
+
+    LumusSpellButton
+      id: btnTorpor
+      text: Torpor (35m)
+      @onClick: castSpell('torpor')
+
+    LumusSpellButton
+      id: btnScutum
+      text: Scutum (40m)
+      @onClick: castSpell('scutum')
+
+    LumusSpellButton
+      id: btnScindere
+      text: Scindere (45m)
+      @onClick: castSpell('scindere')
+
+    LumusSpellButton
+      id: btnGlacies
+      text: Glacies (50m)
+      @onClick: castSpell('glacies')
+
+    LumusSpellButton
+      id: btnSalus
+      text: Salus (60m)
+      @onClick: castSpell('salus')
+
+  HorizontalSeparator
+    id: sep2
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 10
+
+  Label
+    id: alchemyTitle
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 8
+    text: Alquimia — Mestre em Poções (!destilar)
+    color: #8ce99a
+
+  Panel
+    id: alchemyRow
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 28
+    margin-top: 6
+    layout:
+      type: horizontalBox
+      spacing: 6
+
+    Button
+      id: btnDistillVida
+      text: Vida
+      width: 78
+      @onClick: distill('vida')
+
+    Button
+      id: btnDistillMana
+      text: Mana
+      width: 78
+      @onClick: distill('mana')
+
+    Button
+      id: btnDistillAntidoto
+      text: Antídoto
+      width: 78
+      @onClick: distill('antidoto')
+
+  Button
+    id: closeButton
+    !text: tr('Fechar')
+    width: 80
+    anchors.bottom: parent.bottom
+    anchors.right: parent.right
+    @onClick: hide()
