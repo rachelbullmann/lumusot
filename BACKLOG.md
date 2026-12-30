@@ -24,7 +24,8 @@ Planejamento ordenado por dependência técnica, já 100% rebrandado para **Lumu
 - [ ] **[LumusOT] Mapear Vila Arcana / Mercado das Relíquias (Mestre Vaelen, Alfaiate Clara, Estação do Expresso Astral e esgotos)** — Mapa RME & OTClient — Dev B
 - [ ] **[LumusOT] Mapear Academia de Aethelgard (pátio, Ala Médica da Curandeira Elena, estação e Salas Comunais das 4 Ordens)** — Mapa RME & OTClient — Dev B
 - [ ] **[LumusOT] Delimitar zonas de caça da Spec 006 e enviar coordenadas `(x, y, z)` ao Dev A para atualizar `lumusot_constants.lua`** — Mapa RME & OTClient — Dev B
-- [ ] **[LumusOT] Criar/adaptar outfits das 4 Ordens (Solis, Umbra, Aether, Terra), Oráculo de Seleção, varinhas e grimórios** — Sprites (Aseprite/LibreSprite) — Dev B
+- [x] **[LumusOT] Criar/adaptar outfits das 4 Ordens (Solis, Umbra, Aether, Terra) em 64×64 RGBA com animações Idle + Walk (`client/sprites/outfits/` + `scripts/recolor_orders.py`)** — Sprites — Ambos
+- [ ] **[LumusOT] Criar sprites do Oráculo de Seleção, varinhas e grimórios (32×32 px)** — Sprites (Aseprite/LibreSprite) — Dev B
 - [ ] **[LumusOT] Criar efeitos visuais de *Exarmare*, *Ignis*, *Torpor* e *Scutum*** — Sprites & OTClient — Dev B
 - [ ] **[LumusOT] Empacotar PNGs no Object Builder (`.spr` / `.dat`) e testar no OTClient** — Sprites & OTClient — Dev B
 
