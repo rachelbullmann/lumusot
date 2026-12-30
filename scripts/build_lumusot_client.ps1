@@ -40,8 +40,9 @@ foreach ($item in @("data", "modules", "mods", "otclientrc.lua")) {
 }
 Remove-Item -Recurse -Force -ErrorAction SilentlyContinue $TmpDir
 
-Write-Host "[4/4] Aplicando configuracao e Painel Arcano do LumusOT..."
+Write-Host "[4/4] Aplicando configuracao, wallpaper e Painel Arcano do LumusOT..."
 Copy-Item -Path (Join-Path $RepoRoot "client\config\init.lua") -Destination (Join-Path $Dest "init.lua") -Force
+Copy-Item -Path (Join-Path $RepoRoot "client\assets\background.png") -Destination (Join-Path $Dest "data\images\background.png") -Force
 Copy-Item -Path (Join-Path $RepoRoot "client\mods\lumusot") -Destination (Join-Path $Dest "mods\lumusot") -Recurse -Force
 
 Write-Host "Pronto! Abra $Dest\LumusOT.exe para jogar." -ForegroundColor Green
