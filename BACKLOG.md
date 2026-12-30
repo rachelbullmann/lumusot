@@ -25,6 +25,6 @@ Planejamento atualizado para colocar uma **base estável de OTServ (Canary/TFS +
 
 ## Fase 4 — Customização Incremental (Pós-Boot, no seu Ritmo)
 - [ ] **[LumusOT] Anexar ala customizada da Academia de Aethelgard e Salão de Seleção no mapa via RME e atualizar `LUMUSOT.POSITIONS`** — Mapa RME
-- [ ] **[LumusOT] Implementar Fase 2 da Spec 005: NPCs professores de aulas na Academia de Aethelgard** — Servidor & Scripts
-- [ ] **[LumusOT] Implementar Linked Tasks / QoL inspirado no RubinOT** — Servidor & Cliente
+- [x] **[LumusOT] Implementar Fase 2 da Spec 005: NPCs professores de aulas na Academia de Aethelgard (Professora Lyra, Professor Ignazio, Professora Selene)** — Servidor & Scripts
+- [x] **[LumusOT] Implementar Linked Tasks / QoL inspirado no RubinOT (`!tasks`, 8 etapas encadeadas com as criaturas da Spec 006)** — Servidor & Cliente
 - [ ] **[LumusOT] Substituir sprites padrão por sprites 45° customizados (`USE_CUSTOM_ITEMS = true` + `items_lumusot.xml` + Object Builder `.spr`/`.dat`)** — Arte & Cliente

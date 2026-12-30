@@ -31,8 +31,8 @@ npcConfig.flags = {
 
 npcConfig.shop = {
 	{ itemName = "varinha de azevinho", clientId = LUMUSOT.ITEMS.WAND_AZEVINHO, buy = 250 },
-	{ itemName = "varinha de teixo", clientId = LUMUSOT.ITEMS.WAND_TEIXO, buy = 600 },
-	{ itemName = "varinha de salgueiro", clientId = LUMUSOT.ITEMS.WAND_SALGUEIRO, buy = 950 },
+	{ itemName = "varinha de teixo", clientId = LUMUSOT.ITEMS.WAND_TEIXO, buy = 1200 },
+	{ itemName = "varinha de salgueiro", clientId = LUMUSOT.ITEMS.WAND_SALGUEIRO, buy = 3500 },
 }
 
 local keywordHandler = KeywordHandler:new()

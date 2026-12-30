@@ -12,6 +12,9 @@ local MVP_NPCS = {
 	{ name = "Curandeira Elena", dx = -2, dy = 0 },
 	{ name = "Condutor Silas", dx = 0, dy = 2 },
 	{ name = "Arquimestre Doran", dx = 2, dy = 2 },
+	{ name = "Professora Lyra", dx = -2, dy = 2 },
+	{ name = "Professor Ignazio", dx = 4, dy = -2 },
+	{ name = "Professora Selene", dx = 4, dy = 0 },
 }
 
 function setupTalk.onSay(player, words, param)
