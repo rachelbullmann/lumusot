@@ -235,6 +235,8 @@ def check_xml_files() -> list[str]:
     errors = []
     if not XML_DIR.exists():
         return errors
+
+    defined_custom_items = set()
     for xml_file in sorted(XML_DIR.glob("*.xml")):
         try:
             tree = ET.parse(xml_file)
@@ -246,8 +248,25 @@ def check_xml_files() -> list[str]:
                     if vid in seen:
                         errors.append(f"{xml_file.name}: vocation id duplicado '{vid}'")
                     seen.add(vid)
+            elif root.tag == "items":
+                seen = set()
+                for it in root.findall("item"):
+                    iid = it.attrib.get("id")
+                    if iid in seen:
+                        errors.append(f"{xml_file.name}: item id duplicado '{iid}'")
+                    seen.add(iid)
+                    defined_custom_items.add(iid)
         except ET.ParseError as exc:
             errors.append(f"{xml_file.relative_to(ROOT)}: XML inválido ({exc})")
+
+    # Cross-check: todo item 500xx em lumusot_constants.lua precisa existir em items_lumusot.xml
+    constants_text = (LUA_DIR / "lib" / "lumusot_constants.lua").read_text(encoding="utf-8")
+    items_block = re.search(r"LUMUSOT\.ITEMS\s*=\s*\{(.*?)\n\}", constants_text, re.S)
+    if items_block and defined_custom_items:
+        for name, val in re.findall(r"([A-Z0-9_]+)\s*=\s*(50\d{3})\b", items_block.group(1)):
+            if val not in defined_custom_items:
+                errors.append(f"Item {name} ({val}) em lumusot_constants.lua não encontrado em items_lumusot.xml")
+
     return errors
 
 

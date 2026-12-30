@@ -37,6 +37,7 @@ services:
     volumes:
       - ./server/data/scripts/lumusot:/srv/data/scripts/lumusot
       - ./server/data/XML/vocations_lumusot.xml:/srv/data/XML/vocations_lumusot.xml:ro
+      - ./server/data/XML/items_lumusot.xml:/srv/data/XML/items_lumusot.xml:ro
 
 volumes:
   mariadb_data:

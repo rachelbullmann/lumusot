@@ -108,6 +108,26 @@ LUMUSOT.VOCATIONS = {
 	},
 }
 
+-- Especializações Avançadas / Promotions Nível 20+ (Spec 008 — abertas a qualquer Ordem)
+LUMUSOT.PROMOTIONS = {
+	[1] = {
+		id = 1,
+		key = "auror",
+		name = "Auror",
+		engineVocationId = 5,
+		minLevel = 20,
+		description = "Caçador das Artes das Trevas: bônus contra criaturas sombrias e regeneração acelerada.",
+	},
+	[2] = {
+		id = 2,
+		key = "mestre_pocoes",
+		name = "Mestre em Poções",
+		engineVocationId = 6,
+		minLevel = 20,
+		description = "Alquimista avançado: destila poções superiores via !destilar com drops de criaturas.",
+	},
+}
+
 -- Faixa reservada de IDs customizados LumusOT (50001–50099)
 -- Atualizar conforme items.xml / Object Builder final.
 LUMUSOT.ITEMS = {

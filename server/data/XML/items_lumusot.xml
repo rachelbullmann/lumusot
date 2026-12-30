@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- LumusOT — Itens Customizados (Faixa Reservada 50001–50099 | Spec 002 / 005 / 006 / 007 / 009) -->
+<items>
+	<!-- Varinhas (50001–50004) -->
+	<item id="50001" article="uma" name="varinha basica">
+		<attribute key="description" value="Uma varinha de carvalho simples entregue por Mestre Vaelen aos aprendizes." />
+		<attribute key="weight" value="1800" />
+		<attribute key="weaponType" value="wand" />
+		<attribute key="shootType" value="energy" />
+		<attribute key="range" value="4" />
+	</item>
+	<item id="50002" article="uma" name="varinha de azevinho">
+		<attribute key="description" value="Varinha equilibrada de azevinho, entalhada com runas arcanas." />
+		<attribute key="weight" value="1900" />
+		<attribute key="weaponType" value="wand" />
+		<attribute key="shootType" value="fire" />
+		<attribute key="range" value="4" />
+	</item>
+	<item id="50003" article="uma" name="varinha de teixo">
+		<attribute key="description" value="Varinha potente de teixo escuro, preferida por duelistas experientes." />
+		<attribute key="weight" value="2000" />
+		<attribute key="weaponType" value="wand" />
+		<attribute key="shootType" value="death" />
+		<attribute key="range" value="5" />
+	</item>
+	<item id="50004" article="uma" name="varinha de salgueiro">
+		<attribute key="description" value="Varinha flexível de salgueiro, excelente para feitiços de cura e controle." />
+		<attribute key="weight" value="1850" />
+		<attribute key="weaponType" value="wand" />
+		<attribute key="shootType" value="ice" />
+		<attribute key="range" value="5" />
+	</item>
+
+	<!-- Capas e Equipamentos (50010–50015) -->
+	<item id="50010" article="uma" name="capa de aprendiz">
+		<attribute key="description" value="Manto simples usado pelos recém-chegados da Vila Arcana." />
+		<attribute key="weight" value="1500" />
+		<attribute key="armor" value="4" />
+		<attribute key="slotType" value="body" />
+	</item>
+	<item id="50011" article="uma" name="capa da ordem de solis">
+		<attribute key="description" value="Manto dourado e carmesim costurado por Alfaiate Clara para membros de Solis." />
+		<attribute key="weight" value="1600" />
+		<attribute key="armor" value="6" />
+		<attribute key="slotType" value="body" />
+	</item>
+	<item id="50012" article="uma" name="capa da ordem de umbra">
+		<attribute key="description" value="Manto esmeralda e obsidiana costurado por Alfaiate Clara para membros de Umbra." />
+		<attribute key="weight" value="1600" />
+		<attribute key="armor" value="6" />
+		<attribute key="slotType" value="body" />
+	</item>
+	<item id="50013" article="uma" name="capa da ordem de aether">
+		<attribute key="description" value="Manto safira e prata costurado por Alfaiate Clara para membros de Aether." />
+		<attribute key="weight" value="1600" />
+		<attribute key="armor" value="6" />
+		<attribute key="slotType" value="body" />
+	</item>
+	<item id="50014" article="uma" name="capa da ordem de terra">
+		<attribute key="description" value="Manto âmbar e musgo costurado por Alfaiate Clara para membros de Terra." />
+		<attribute key="weight" value="1600" />
+		<attribute key="armor" value="6" />
+		<attribute key="slotType" value="body" />
+	</item>
+	<item id="50015" article="uma" name="bolsa arcana">
+		<attribute key="description" value="Bolsa encantada com espaço interno ampliado." />
+		<attribute key="weight" value="1200" />
+		<attribute key="containerSize" value="20" />
+		<attribute key="slotType" value="backpack" />
+	</item>
+
+	<!-- Poções e Consumíveis (50016–50019) -->
+	<item id="50016" article="uma" name="pocao de vida menor">
+		<attribute key="description" value="Restaura uma pequena quantidade de vitalidade." />
+		<attribute key="weight" value="250" />
+	</item>
+	<item id="50017" article="uma" name="pocao de mana menor">
+		<attribute key="description" value="Restaura uma pequena quantidade de energia arcana." />
+		<attribute key="weight" value="250" />
+	</item>
+	<item id="50018" article="um" name="antidoto herbal">
+		<attribute key="description" value="Neutraliza venenos e toxinas leves." />
+		<attribute key="weight" value="200" />
+	</item>
+	<item id="50019" article="uma" name="pocao de vida media">
+		<attribute key="description" value="Poção concentrada que restaura boa parte da vitalidade." />
+		<attribute key="weight" value="300" />
+	</item>
+
+	<!-- Grimórios dos 8 Feitiços Iniciais (50020–50027) -->
+	<item id="50020" article="um" name="grimorio de exarmare">
+		<attribute key="description" value="Use para decifrar e aprender o feitiço Exarmare (nível 8+)." />
+		<attribute key="weight" value="1000" />
+	</item>
+	<item id="50021" article="um" name="grimorio de ignis">
+		<attribute key="description" value="Use para decifrar e aprender o feitiço Ignis (nível 10+)." />
+		<attribute key="weight" value="1000" />
+	</item>
+	<item id="50022" article="um" name="grimorio de torpor">
+		<attribute key="description" value="Use para decifrar e aprender o feitiço Torpor (nível 12+)." />
+		<attribute key="weight" value="1000" />
+	</item>
+	<item id="50023" article="um" name="grimorio de scutum">
+		<attribute key="description" value="Use para decifrar e aprender o feitiço Scutum (nível 12+)." />
+		<attribute key="weight" value="1000" />
+	</item>
+	<item id="50024" article="um" name="grimorio de sanare">
+		<attribute key="description" value="Use para decifrar e aprender o feitiço Sanare (nível 1+)." />
+		<attribute key="weight" value="1000" />
+	</item>
+	<item id="50025" article="um" name="grimorio de scindere">
+		<attribute key="description" value="Use para decifrar e aprender o feitiço Scindere (nível 15+)." />
+		<attribute key="weight" value="1000" />
+	</item>
+	<item id="50026" article="um" name="grimorio de glacies">
+		<attribute key="description" value="Use para decifrar e aprender o feitiço Glacies (nível 16+)." />
+		<attribute key="weight" value="1000" />
+	</item>
+	<item id="50027" article="um" name="grimorio de salus">
+		<attribute key="description" value="Use para decifrar e aprender o feitiço Salus (nível 18+)." />
+		<attribute key="weight" value="1000" />
+	</item>
+
+	<!-- Drops Temáticos das 8 Criaturas Iniciais (50030–50045) -->
+	<item id="50030" article="um" name="queijo magico">
+		<attribute key="description" value="Um pedaço de queijo levemente encantado encontrado nos esgotos." />
+		<attribute key="weight" value="200" />
+	</item>
+	<item id="50031" article="um" name="po de rato">
+		<attribute key="description" value="Ingrediente comum usado em tarefas iniciais de aprendizes." />
+		<attribute key="weight" value="100" />
+	</item>
+	<item id="50032" article="uma" name="raiz de mandragora">
+		<attribute key="description" value="Raiz alquímica preciosa usada por Mestres em Poções." />
+		<attribute key="weight" value="350" />
+	</item>
+	<item id="50033" article="uma" name="pequena bolsa de ervas">
+		<attribute key="description" value="Contém folhas aromáticas colhidas nos jardins da Vila Arcana." />
+		<attribute key="weight" value="300" />
+	</item>
+	<item id="50034" article="uma" name="asa de diabrete">
+		<attribute key="description" value="Asa translúcida vibrante de energia arcana, útil em alquimia." />
+		<attribute key="weight" value="150" />
+	</item>
+	<item id="50035" article="um" name="fragmento de sombra">
+		<attribute key="description" value="Resíduo frio deixado por criaturas das trevas." />
+		<attribute key="weight" value="200" />
+	</item>
+	<item id="50036" article="um" name="anel de foco">
+		<attribute key="description" value="Anel simples que estabiliza a canalização mágica." />
+		<attribute key="weight" value="100" />
+		<attribute key="slotType" value="ring" />
+	</item>
+	<item id="50037" article="uma" name="teia resistente">
+		<attribute key="description" value="Fios densos coletados de aranhas da floresta." />
+		<attribute key="weight" value="180" />
+	</item>
+	<item id="50038" article="um" name="frasco de veneno">
+		<attribute key="description" value="Toxina natural usada em misturas alquímicas avançadas." />
+		<attribute key="weight" value="250" />
+	</item>
+	<item id="50039" article="uma" name="clava de madeira">
+		<attribute key="description" value="Clava rústica carregada por trasgos menores." />
+		<attribute key="weight" value="4500" />
+		<attribute key="attack" value="14" />
+		<attribute key="defense" value="8" />
+		<attribute key="weaponType" value="club" />
+	</item>
+	<item id="50040" article="uma" name="pele grossa">
+		<attribute key="description" value="Couro resistente aproveitado por artesãos." />
+		<attribute key="weight" value="800" />
+	</item>
+	<item id="50041" article="uma" name="escama magica">
+		<attribute key="description" value="Escama reluzente retirada de uma serpente das sombras." />
+		<attribute key="weight" value="300" />
+	</item>
+	<item id="50042" article="uma" name="presa venenosa">
+		<attribute key="description" value="Presa afiada com resquícios de veneno arcano." />
+		<attribute key="weight" value="200" />
+	</item>
+	<item id="50043" article="um" name="manto rasgado">
+		<attribute key="description" value="Tecido etéreo gelado ao toque." />
+		<attribute key="weight" value="500" />
+	</item>
+	<item id="50044" article="uma" name="essencia de frio">
+		<attribute key="description" value="Condensação mágica de frio extremo." />
+		<attribute key="weight" value="250" />
+	</item>
+	<item id="50045" article="uma" name="gema da alma">
+		<attribute key="description" value="Relíquia rara obtida de patrulhas sombrias." />
+		<attribute key="weight" value="400" />
+	</item>
+</items>
