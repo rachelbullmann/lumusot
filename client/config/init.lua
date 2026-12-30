@@ -62,10 +62,10 @@ if ENABLE_SERVERS then
     -- @table Servers_init
     --
     Servers_init = {
-        -- LumusOT — Servidor Local (Docker)
+        -- LumusOT — Servidor Local (Docker Canary / Protocolo 15.32)
         ["http://127.0.0.1:8080/login.php"] = {
             port = 8080,
-            protocol = 1525,
+            protocol = 1532,
             httpLogin = true,
             useAuthenticator = false
         }
