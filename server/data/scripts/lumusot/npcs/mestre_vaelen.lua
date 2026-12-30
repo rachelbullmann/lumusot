@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — NPC: Mestre Vaelen (Spec 003 Atualizada / 007 / 009)
 -- Artesão de Varinhas na Vila Arcana / Mercado das Relíquias.
 -- Permite escolher o Arquétipo de Combate (storage 60004), entrega a Varinha Básica 1x (storage 60002),

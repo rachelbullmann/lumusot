@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Criatura: Diabrete (Spec 006 / 009)
 -- Local: Pátio Externo de Aethelgard / Torre Leste | Nível recomendado: 6–10
 

@@ -26,18 +26,26 @@ services:
       mariadb:
         condition: service_healthy
     environment:
-      MYSQL_HOST: mariadb
-      MYSQL_PORT: 3306
-      MYSQL_DATABASE: ${MYSQL_DATABASE:-lumusot}
-      MYSQL_USER: ${MYSQL_USER:-lumusot_user}
-      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-lumusot_pass_dev}
+      CANARY_DB_HOST: mariadb
+      CANARY_DB_PORT: 3306
+      CANARY_DB_NAME: ${MYSQL_DATABASE:-lumusot}
+      CANARY_DB_USER: ${MYSQL_USER:-lumusot_user}
+      CANARY_DB_PASSWORD: ${MYSQL_PASSWORD:-lumusot_pass_dev}
+      CANARY_SERVER_NAME: ${SERVER_NAME:-LumusOT}
+      CANARY_SERVER_IP: ${SERVER_IP:-127.0.0.1}
+      CANARY_LOGIN_PORT: ${LOGIN_PORT:-7171}
+      CANARY_GAME_PORT: ${GAME_PORT:-7172}
+      CANARY_STATUS_PORT: 7173
+      CANARY_TEST_ACCOUNTS: "true"
+      CANARY_DATA_PACK: data-otservbr-global
     ports:
       - "${LOGIN_PORT:-7171}:7171"
       - "${GAME_PORT:-7172}:7172"
+      - "7173:7173"
     volumes:
-      - ./server/data/scripts/lumusot:/srv/data/scripts/lumusot
-      - ./server/data/XML/vocations_lumusot.xml:/srv/data/XML/vocations_lumusot.xml:ro
-      - ./server/data/XML/items_lumusot.xml:/srv/data/XML/items_lumusot.xml:ro
+      - ./server/data/scripts/lumusot:/canary/data-otservbr-global/scripts/lumusot
+      - canary_world:/canary/data-otservbr-global/world
 
 volumes:
   mariadb_data:
+  canary_world:

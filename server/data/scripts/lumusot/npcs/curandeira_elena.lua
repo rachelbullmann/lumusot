@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — NPC: Curandeira Elena (Spec 007 / 009)
 -- Ala Médica da Academia de Aethelgard. Restaura 100% do HP, remove veneno/queimadura
 -- (grátis até nível 10; pequena taxa após) e vende poções básicas.

@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — NPC: Arquimestre Doran (Spec 008 / 009)
 -- Responsável pela Avaliação de Especialização / Promotion no Nível 20+ (storage 60005).
 -- Aberto a qualquer Ordem: Auror (1) ou Mestre em Poções (2).

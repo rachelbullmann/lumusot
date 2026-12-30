@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Feitiço: Salus (Spec 002 / 005 / 009)
 -- Cura em alvo aliado ou área pequena ao redor do conjurador. Bônus leve para Ordem de Terra.
 

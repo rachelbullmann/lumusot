@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Criatura: Bicho-Papão (Spec 006 / 009)
 -- Local: Porões de Aethelgard / Salas Abandonadas | Nível recomendado: 8–12
 

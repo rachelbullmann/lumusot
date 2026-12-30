@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Criatura: Serpente das Sombras (Spec 006 / 009)
 -- Local: Câmara / Esgoto Profundo de Aethelgard | Nível recomendado: 16–22
 

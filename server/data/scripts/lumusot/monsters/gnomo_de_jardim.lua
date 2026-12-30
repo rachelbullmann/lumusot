@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Criatura: Gnomo de Jardim (Spec 006 / 009)
 -- Local: Jardins da Vila Arcana / Arredores | Nível recomendado: 3–6
 

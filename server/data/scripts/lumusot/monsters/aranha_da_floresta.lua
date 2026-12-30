@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Criatura: Aranha da Floresta (Spec 006 / 009)
 -- Local: Borda da Floresta Sombria | Nível recomendado: 10–15
 

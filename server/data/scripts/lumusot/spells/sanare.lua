@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Feitiço: Sanare (Spec 002 / 005 / 009)
 -- Cura própria inicial (desbloqueada para todos os jogadores desde o nível 1). Bônus leve para Ordem de Terra.
 

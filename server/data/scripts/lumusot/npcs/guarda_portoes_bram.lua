@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — NPC: Guarda-Portões Bram (Spec 007 / 009)
 -- Guia da jornada inicial na Vila Arcana. Verifica Ordem (60001) e Varinha (60002),
 -- entrega suprimentos iniciais e libera o bilhete do Expresso Astral (storage 60003).

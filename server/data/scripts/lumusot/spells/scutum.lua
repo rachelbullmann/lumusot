@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Feitiço: Scutum (Spec 002 / 005 / 009)
 -- Escudo temporário que absorve dano por alguns segundos. Bônus leve para Ordem de Solis.
 

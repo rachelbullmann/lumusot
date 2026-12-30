@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Feitiço: Exarmare (Spec 002 / 005 / 009)
 -- Dano físico/energia em alvo único + interrupção/desarme curto. Bônus leve para Ordem de Solis.
 

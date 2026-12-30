@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Criatura: Trasgo Menor (Spec 006 / 009)
 -- Local: Cavernas / Passagem Subterrânea | Nível recomendado: 14–18
 

@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Feitiço: Scindere (Spec 002 / 005 / 009)
 -- Dano físico cortante em alvo único + sangramento por tempo.
 

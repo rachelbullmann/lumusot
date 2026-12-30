@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Sistema de Ordens (60001) e Vocações Desacopladas (60004)
 -- Spec 003 Atualizada + Spec 005 (desbloqueio inicial de Sanare)
 

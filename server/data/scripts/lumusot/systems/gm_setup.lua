@@ -39,4 +39,5 @@ function setupTalk.onSay(player, words, param)
 end
 
 setupTalk:separator(" ")
+setupTalk:groupType("god")
 setupTalk:register()

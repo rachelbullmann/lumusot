@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — NPC: Alfaiate Clara (Spec 007 / 009)
 -- Loja de capas, uniformes e bolsas no Mercado das Relíquias (Vila Arcana).
 

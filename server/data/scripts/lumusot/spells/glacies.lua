@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Feitiço: Glacies (Spec 002 / 005 / 009)
 -- Dano de gelo em área pequena + redução de velocidade (slow).
 

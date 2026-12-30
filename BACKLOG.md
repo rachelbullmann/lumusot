@@ -6,7 +6,7 @@ Planejamento atualizado para colocar uma **base estável de OTServ (Canary/TFS +
 - [x] **[LumusOT] Criar repositório `lumusot` no GitHub com `docs/`, `specs/` (001–009) e `AGENT.md`** — Fundação
 - [x] **[LumusOT] Configurar `.gitignore`, `.env.example` e `docker-compose.yml` (MariaDB + Canary)** — Fundação
 - [x] **[LumusOT] Adaptar `lumusot_constants.lua` com modo nativo (`USE_CUSTOM_ITEMS = false`) para boot imediato sem precisar de `.spr`/`.dat` customizados** — Servidor & Scripts
-- [ ] **[LumusOT] Subir Canary + MariaDB localmente via `docker compose up -d` e validar boot limpo no console** — Infra & QA
+- [x] **[LumusOT] Subir Canary + MariaDB localmente via `docker compose up -d` e validar boot limpo no console (0 erros Lua, `LumusOT server online!`)** — Infra & QA
 - [ ] **[LumusOT] Conectar com o OTClient padrão (mapa/sprites nativos) em `127.0.0.1:7171` e carregar o módulo `client/mods/lumusot/` (`Ctrl+L`)** — Cliente & QA
 
 ## Fase 2 — Sistemas LumusOT já Prontos para Testar na Base Padrão

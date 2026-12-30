@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Sincronização Servidor → OTClient via ExtendedOpcode 201
 -- Envia Ordem (60001), Arquétipo (60004), Promotion (60005) e Feitiços aprendidos (60020–60027).
 

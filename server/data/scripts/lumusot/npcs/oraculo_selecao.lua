@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — NPC: Oráculo de Seleção (Spec 001 / 003 Atualizada / 009)
 -- Define a Ordem do jogador em storage 60001 (1=Solis, 2=Umbra, 3=Aether, 4=Terra).
 -- Impede troca após a primeira seleção.

@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — NPC: Condutor Silas (Spec 004 / 007 / 009)
 -- Responsável pelo Expresso Astral: transporte bidirecional entre
 -- Vila Arcana e Academia de Aethelgard (exige storage 60003 == 1).

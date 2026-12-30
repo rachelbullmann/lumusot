@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Sistema de Especializações / Promotions Nível 20+ (Spec 008 / 009)
 -- Storage 60005: 1 = Auror, 2 = Mestre em Poções (aberta a qualquer Ordem).
 
@@ -113,4 +117,5 @@ function distillTalk.onSay(player, words, param)
 end
 
 distillTalk:separator(" ")
+distillTalk:groupType("normal")
 distillTalk:register()

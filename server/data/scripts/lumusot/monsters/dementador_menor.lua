@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Criatura: Dementador Menor (Spec 006 / 009)
 -- Local: Fronteira da Floresta Sombria / Lago Nebuloso | Nível recomendado: 20+
 

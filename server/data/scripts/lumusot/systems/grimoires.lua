@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Sistema de Leitura de Grimórios (Specs 002, 005 e 009)
 -- Permite desbloquear os feitiços iniciais via item consumível (Grimório),
 -- gravando na faixa de storages 60020–60039 e impedindo uso duplicado.

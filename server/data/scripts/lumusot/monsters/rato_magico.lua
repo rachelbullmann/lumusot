@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Criatura: Rato Mágico (Spec 006 / 009)
 -- Local: Vila Arcana / Esgotos | Nível recomendado: 1–4
 

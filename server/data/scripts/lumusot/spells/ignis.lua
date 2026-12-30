@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Feitiço: Ignis (Spec 002 / 005 / 009)
 -- Dano de fogo em cone curto + queimadura leve por tempo.
 

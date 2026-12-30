@@ -1,3 +1,7 @@
+if not LUMUSOT then
+	dofile(DATA_DIRECTORY .. "/scripts/lumusot/lib/lumusot_constants.lua")
+end
+
 -- LumusOT — Feitiço: Torpor (Spec 002 / 005 / 009)
 -- Dano arcano moderado + atordoamento curto (stun/paralyze) no alvo.
 
