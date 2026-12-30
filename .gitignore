@@ -1,0 +1,31 @@
+# Environment & secrets
+.env
+*.local.env
+
+# Logs & runtime data
+*.log
+logs/
+server/logs/
+server/data/reports/
+docker-data/
+
+# Database dumps & local volumes
+*.sql.gz
+*.dump
+mysql-data/
+mariadb-data/
+
+# Build & editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+node_modules/
+
+# Large binary client/map caches (keep tracked only when intentional)
+client/cache/
+*.otbm.bak

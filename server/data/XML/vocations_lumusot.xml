@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- LumusOT — Vocações / Arquétipos Desacoplados (Spec 003 Atualizada + Spec 008 + Spec 009) -->
+<vocations>
+	<vocation id="0" clientid="0" name="Aprendiz" description="um aprendiz arcano" gaincap="10" gainhp="5" gainmana="5" gainhpticks="6" gainhpamount="1" gainmanaticks="6" gainmanaamount="1" manamultiplier="4.0" attackspeed="2000" basespeed="220" soulmax="100" gainsoulticks="120" fromvoc="0">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+	</vocation>
+
+	<vocation id="1" clientid="3" name="Arquimago" description="um arquimago" gaincap="10" gainhp="5" gainmana="30" gainhpticks="6" gainhpamount="1" gainmanaticks="3" gainmanaamount="2" manamultiplier="1.1" attackspeed="2000" basespeed="220" soulmax="100" gainsoulticks="120" fromvoc="1">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+	</vocation>
+
+	<vocation id="2" clientid="4" name="Curandeiro" description="um curandeiro herbalista" gaincap="10" gainhp="5" gainmana="30" gainhpticks="6" gainhpamount="1" gainmanaticks="3" gainmanaamount="2" manamultiplier="1.1" attackspeed="2000" basespeed="220" soulmax="100" gainsoulticks="120" fromvoc="2">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+	</vocation>
+
+	<vocation id="3" clientid="2" name="Sentinel" description="um sentinel atirador" gaincap="20" gainhp="10" gainmana="15" gainhpticks="4" gainhpamount="1" gainmanaticks="4" gainmanaamount="2" manamultiplier="1.4" attackspeed="2000" basespeed="220" soulmax="100" gainsoulticks="120" fromvoc="3">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+	</vocation>
+
+	<vocation id="4" clientid="1" name="Guardiao" description="um guardião duelista" gaincap="25" gainhp="15" gainmana="5" gainhpticks="3" gainhpamount="1" gainmanaticks="6" gainmanaamount="2" manamultiplier="3.0" attackspeed="2000" basespeed="220" soulmax="100" gainsoulticks="120" fromvoc="4">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.0" />
+	</vocation>
+
+	<!-- Promotions Nível 20+ (Spec 008 — abertas a qualquer Ordem via storage 60005) -->
+	<vocation id="5" clientid="3" name="Auror" description="um auror de elite" gaincap="20" gainhp="10" gainmana="20" gainhpticks="3" gainhpamount="2" gainmanaticks="3" gainmanaamount="3" manamultiplier="1.2" attackspeed="1900" basespeed="230" soulmax="200" gainsoulticks="60" fromvoc="3">
+		<formula meleeDamage="1.05" distDamage="1.05" defense="1.05" armor="1.05" />
+	</vocation>
+
+	<vocation id="6" clientid="4" name="Mestre em Pocoes" description="um mestre em poções" gaincap="15" gainhp="8" gainmana="30" gainhpticks="4" gainhpamount="2" gainmanaticks="2" gainmanaamount="3" manamultiplier="1.1" attackspeed="2000" basespeed="225" soulmax="200" gainsoulticks="60" fromvoc="2">
+		<formula meleeDamage="1.0" distDamage="1.0" defense="1.0" armor="1.05" />
+	</vocation>
+</vocations>

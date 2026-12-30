@@ -1,0 +1,42 @@
+services:
+  mariadb:
+    image: mariadb:11.4
+    container_name: lumusot-mariadb
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-lumusot_root_dev}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-lumusot}
+      MYSQL_USER: ${MYSQL_USER:-lumusot_user}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-lumusot_pass_dev}
+    ports:
+      - "${MYSQL_PORT:-3306}:3306"
+    volumes:
+      - mariadb_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  lumusot-server:
+    image: ${CANARY_IMAGE:-ghcr.io/opentibiabr/canary:latest}
+    container_name: lumusot-server
+    restart: unless-stopped
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    environment:
+      MYSQL_HOST: mariadb
+      MYSQL_PORT: 3306
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-lumusot}
+      MYSQL_USER: ${MYSQL_USER:-lumusot_user}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-lumusot_pass_dev}
+    ports:
+      - "${LOGIN_PORT:-7171}:7171"
+      - "${GAME_PORT:-7172}:7172"
+    volumes:
+      - ./server/data/scripts/lumusot:/srv/data/scripts/lumusot
+      - ./server/data/XML/vocations_lumusot.xml:/srv/data/XML/vocations_lumusot.xml:ro
+
+volumes:
+  mariadb_data:
