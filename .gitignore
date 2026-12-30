@@ -28,4 +28,5 @@ node_modules/
 
 # Large binary client/map caches (keep tracked only when intentional)
 client/cache/
+LumusOT-Client/
 *.otbm.bak
