@@ -125,7 +125,9 @@ try {
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: radial-gradient(circle at top, #18213d 0%, var(--bg) 55%);
+      background:
+        linear-gradient(180deg, rgba(11, 14, 23, 0.72) 0%, rgba(11, 14, 23, 0.94) 55%, var(--bg) 100%),
+        url('/assets/background.jpg') top center / cover no-repeat fixed;
       color: var(--text);
       line-height: 1.5;
       min-height: 100vh;
