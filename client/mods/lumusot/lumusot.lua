@@ -1,7 +1,7 @@
 -- LumusOT — Módulo OTClient (Painel Arcano, Ordem/Vocação/Promotion e Barra de Feitiços)
 -- Comunicação com o servidor via ExtendedOpcode 201 (JSON)
 
-local OPCODE_LUMUSOT_SYNC = 201
+local OPCODE_LUMUSOT_SYNC = 215
 local lumusotWindow = nil
 local lumusotButton = nil
 

@@ -5,7 +5,7 @@ end
 -- LumusOT — Sincronização Servidor → OTClient via ExtendedOpcode 201
 -- Envia Ordem (60001), Arquétipo (60004), Promotion (60005) e Feitiços aprendidos (60020–60027).
 
-LUMUSOT.OPCODE_CLIENT_SYNC = 201
+LUMUSOT.OPCODE_CLIENT_SYNC = 215
 
 function LUMUSOT.syncClient(player)
 	if not player or not player.sendExtendedOpcode then
